@@ -1,36 +1,17 @@
-[![Actions Status](https://github.com/guilyx/guilyx/workflows/wakatime-stats/badge.svg)](https://github.com/belemlc/belemlc/actions)
-[![Actions Status](https://github.com/guilyx/guilyx/workflows/update-gh-activity/badge.svg)](https://github.com/belemlc/belemlc/actions)
-![](https://visitor-badge.glitch.me/badge?page_id=belemlc.belemlc)
+# Olá, eu sou o Luiz Carlos Belem 👋
 
+Desenvolvedor Full-Stack com foco em aplicações web e mobile, APIs, integrações e infraestrutura em nuvem.
 
-```yaml
-name: Luiz Carlos Belem
-located_in: Rio de Janeiro, RJ
-from: Brazil
-habilities: ["Fullstack Developer", "Backend Developer", "Frontend Sometimes"]
+- 📍 **Localização:** Rio de Janeiro, RJ — Brasil
+- 💻 **Foco atual:** Desenvolvimento Full-Stack (Web & Mobile), APIs REST, integrações e deploy em cloud/Docker
+- 🛠️ **Principais tecnologias:** PHP (Laravel), JavaScript / TypeScript (React, Angular), Flutter / Ionic, Node.js, bancos relacionais e não-relacionais, Docker e cloud (AWS, DigitalOcean, Oracle Cloud, Vercel)
 
-currently_learning: ["Go lang", "Devops", "Microservices"]
-hobbies: ["Basketball", "Games", "Films"]
+---
 
-```
+### O que eu costumo construir
+- Aplicações web e mobile completas, do banco de dados e regras de negócio à interface.
+- Integrações com serviços externos, APIs de terceiros, pagamentos e automações.
+- Ambientes containerizados e rotinas de entrega confiáveis.
 
-![Rashmi's Github Stats](https://github-readme-stats.vercel.app/api?username=belemlc&count_private=true&show_icons=true&include_all_commits=true)
-<br />
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=belemlc&hide=TeX&layout=compact)
-
-📊 **This Week I Spent My Time On** 
-
-```text
-⌚︎ Time Zone: America/Sao Paulo
-
-💬 Programming Languages: 
-PHP                      3 hrs 29 mins       █████████████░░░░░░░░░░░░   53.55% 
-NODE                     1 hr 27 mins        █████░░░░░░░░░░░░░░░░░░░░   22.37% 
-GO                       48 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.35% 
-Other                    24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   6.17% 
-Markdown                 16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   4.3%
-
-```
-
-
-<!--END_SECTION:waka-->
+### Contato
+- GitHub: [belemlc](https://github.com/belemlc)
